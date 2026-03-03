@@ -1,0 +1,14 @@
+C:\Users\HUAWEI\source\repos\Finance\Finance\bin\Debug\net8.0\Finance.exe
+C:\Users\HUAWEI\source\repos\Finance\Finance\bin\Debug\net8.0\Finance.deps.json
+C:\Users\HUAWEI\source\repos\Finance\Finance\bin\Debug\net8.0\Finance.runtimeconfig.json
+C:\Users\HUAWEI\source\repos\Finance\Finance\bin\Debug\net8.0\Finance.dll
+C:\Users\HUAWEI\source\repos\Finance\Finance\bin\Debug\net8.0\Finance.pdb
+C:\Users\HUAWEI\source\repos\Finance\Finance\obj\Debug\net8.0\Finance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HUAWEI\source\repos\Finance\Finance\obj\Debug\net8.0\Finance.AssemblyInfoInputs.cache
+C:\Users\HUAWEI\source\repos\Finance\Finance\obj\Debug\net8.0\Finance.AssemblyInfo.cs
+C:\Users\HUAWEI\source\repos\Finance\Finance\obj\Debug\net8.0\Finance.csproj.CoreCompileInputs.cache
+C:\Users\HUAWEI\source\repos\Finance\Finance\obj\Debug\net8.0\Finance.dll
+C:\Users\HUAWEI\source\repos\Finance\Finance\obj\Debug\net8.0\refint\Finance.dll
+C:\Users\HUAWEI\source\repos\Finance\Finance\obj\Debug\net8.0\Finance.pdb
+C:\Users\HUAWEI\source\repos\Finance\Finance\obj\Debug\net8.0\Finance.genruntimeconfig.cache
+C:\Users\HUAWEI\source\repos\Finance\Finance\obj\Debug\net8.0\ref\Finance.dll
